@@ -1,0 +1,16 @@
+{
+  "name": "nextmobile-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal NextMobile MCP server and CLI for Android automation via adb.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "doctor": "node build/doctor-cli.js",
+    "mcp": "node build/cli.js mcp"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
